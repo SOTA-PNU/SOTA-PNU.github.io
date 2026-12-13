@@ -1,9 +1,57 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-19T02:30:39.339Z",
+  "generatedAt": "2026-12-13T07:41:16.894Z",
   "source": "갤러리",
-  "count": 3,
+  "count": 4,
   "albums": [
+    {
+      "id": "2026-09-iiswc-2026",
+      "title": "IISWC 2026",
+      "date": "2026-09-27",
+      "year": 2026,
+      "category": "lab",
+      "place": "미국 콜로라도 볼더",
+      "description": "IEEE International Symposium on Workload Characterization 참석 및 포스터 발표",
+      "cover": "assets/images/gallery/2026-09-iiswc-2026/01-01-img-8250.jpg",
+      "photos": [
+        {
+          "src": "assets/images/gallery/2026-09-iiswc-2026/01-01-img-8250.jpg",
+          "caption": "IISWC 2026 본회의장 (미국 콜로라도 볼더)"
+        },
+        {
+          "src": "assets/images/gallery/2026-09-iiswc-2026/02-02-kakao-43-001.jpg",
+          "caption": "IISWC 2026 행사장 입구"
+        },
+        {
+          "src": "assets/images/gallery/2026-09-iiswc-2026/03-03-img-8068.jpg",
+          "caption": "기조연설: AI and the Energy Bottleneck (AMD)"
+        },
+        {
+          "src": "assets/images/gallery/2026-09-iiswc-2026/04-05-img-8144.jpg",
+          "caption": "포스터: Compiler-Assisted Operating-System Scheduler for Simultaneous Multithreading"
+        },
+        {
+          "src": "assets/images/gallery/2026-09-iiswc-2026/05-06-kakao-13-003.jpg",
+          "caption": "포스터 세션 발표"
+        },
+        {
+          "src": "assets/images/gallery/2026-09-iiswc-2026/06-10-img-8178.jpg",
+          "caption": "Flatirons 트레일"
+        },
+        {
+          "src": "assets/images/gallery/2026-09-iiswc-2026/07-11-kakao-08-001.jpg",
+          "caption": "Flatirons 앞에서"
+        },
+        {
+          "src": "assets/images/gallery/2026-09-iiswc-2026/08-12-kakao-24-027.jpg",
+          "caption": "Chautauqua Park 전경"
+        },
+        {
+          "src": "assets/images/gallery/2026-09-iiswc-2026/09-14-img-8255.jpg",
+          "caption": "폐회: IISWC 2026 단체 사진"
+        }
+      ]
+    },
     {
       "id": "2026-08-sor-워크샵",
       "title": "SOR 워크샵",
