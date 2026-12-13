@@ -1,9 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T07:59:43.688Z",
+  "generatedAt": "2026-12-13T11:34:59.744Z",
   "source": "갤러리",
-  "count": 6,
+  "count": 7,
   "albums": [
+    {
+      "id": "2026-12-sor-워크샵-2회",
+      "title": "SOR 워크샵 2회",
+      "date": "2026-12-13",
+      "year": 2026,
+      "category": "lab",
+      "place": "서울대학교",
+      "description": "워크샵",
+      "cover": "assets/images/gallery/2026-12-sor-워크샵-2회/01-0000.jpg",
+      "photos": [
+        {
+          "src": "assets/images/gallery/2026-12-sor-워크샵-2회/01-0000.jpg",
+          "caption": ""
+        },
+        {
+          "src": "assets/images/gallery/2026-12-sor-워크샵-2회/02-0001.jpg",
+          "caption": ""
+        },
+        {
+          "src": "assets/images/gallery/2026-12-sor-워크샵-2회/03-0002.jpg",
+          "caption": ""
+        }
+      ]
+    },
     {
       "id": "2026-12-kips-운당학술상",
       "title": "KIPS 운당학술상",
